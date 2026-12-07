@@ -1,7 +1,147 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-06T20:53:48.989265+00:00",
+  "generated_at": "2026-12-07T02:16:55.939499+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "07 December 2026",
+        "time": "09:49 AM",
+        "time_24": "09:49",
+        "latitude": 5.34,
+        "longitude": 126.6,
+        "depth_km": 50.0,
+        "magnitude": 2.4,
+        "location": "123km S 59Â° E of Jose Abad Santos (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.6,
+          5.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "07 December 2026",
+        "time": "09:30 AM",
+        "time_24": "09:30",
+        "latitude": 13.91,
+        "longitude": 120.49,
+        "depth_km": 68.0,
+        "magnitude": 1.9,
+        "location": "018km N 61Â° W of Calatagan (Batangas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.49,
+          13.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "07 December 2026",
+        "time": "09:15 AM",
+        "time_24": "09:15",
+        "latitude": 5.32,
+        "longitude": 125.36,
+        "depth_km": 35.0,
+        "magnitude": 1.9,
+        "location": "013km S 32Â° W of Balut Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.36,
+          5.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "07 December 2026",
+        "time": "08:32 AM",
+        "time_24": "08:32",
+        "latitude": 8.36,
+        "longitude": 124.86,
+        "depth_km": 32.0,
+        "magnitude": 1.4,
+        "location": "002km S 04Â° W of Manolo Fortich (Bukidnon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.86,
+          8.36
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "07 December 2026",
+        "time": "07:48 AM",
+        "time_24": "07:48",
+        "latitude": 11.2,
+        "longitude": 124.07,
+        "depth_km": 32.0,
+        "magnitude": 1.9,
+        "location": "010km S 54Â° E of Daanbantayan (Cebu)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.07,
+          11.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "07 December 2026",
+        "time": "07:20 AM",
+        "time_24": "07:20",
+        "latitude": 7.41,
+        "longitude": 121.85,
+        "depth_km": 4.0,
+        "magnitude": 2.3,
+        "location": "028km N 62Â° W of Sibuco (Zamboanga Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.85,
+          7.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "07 December 2026",
+        "time": "06:22 AM",
+        "time_24": "06:22",
+        "latitude": 13.68,
+        "longitude": 125.68,
+        "depth_km": 63.0,
+        "magnitude": 4.1,
+        "location": "140km S 85Â° E of Gigmoto (Catanduanes)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.68,
+          13.68
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -59,26 +199,6 @@
         "coordinates": [
           120.14,
           13.62
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "date": "07 December 2026",
-        "time": "03:28 AM",
-        "time_24": "03:28",
-        "latitude": 8.78,
-        "longitude": 121.65,
-        "depth_km": 17.0,
-        "magnitude": 2.6,
-        "location": "101km S 29Â° E of Cagayancillo (Palawan)"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          121.65,
-          8.78
         ]
       }
     },
@@ -888,17 +1008,17 @@
         "date": "06 December 2026",
         "time": "12:07 PM",
         "time_24": "12:07",
-        "latitude": 12.9,
-        "longitude": 122.87,
-        "depth_km": 7.0,
-        "magnitude": 2.0,
-        "location": "028km S 25Â° W of San Pascual (Masbate)"
+        "latitude": 12.83,
+        "longitude": 122.89,
+        "depth_km": 8.0,
+        "magnitude": 2.1,
+        "location": "034km S 16Â° W of San Pascual (Masbate)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          122.87,
-          12.9
+          122.89,
+          12.83
         ]
       }
     },
