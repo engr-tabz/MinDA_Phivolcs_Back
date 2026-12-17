@@ -1,7 +1,207 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-17T01:08:06.681352+00:00",
+  "generated_at": "2026-12-17T07:17:23.177126+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "02:33 PM",
+        "time_24": "14:33",
+        "latitude": 13.87,
+        "longitude": 120.6,
+        "depth_km": 111.0,
+        "magnitude": 1.6,
+        "location": "005km N 40Â° W of Calatagan (Batangas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.6,
+          13.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "12:20 PM",
+        "time_24": "12:20",
+        "latitude": 14.98,
+        "longitude": 119.75,
+        "depth_km": 2.0,
+        "magnitude": 2.5,
+        "location": "035km S 76Â° W of San Felipe (Zambales)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.75,
+          14.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "12:18 PM",
+        "time_24": "12:18",
+        "latitude": 15.64,
+        "longitude": 119.85,
+        "depth_km": 21.0,
+        "magnitude": 1.7,
+        "location": "008km N 83Â° W of Candelaria (Zambales)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.85,
+          15.64
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "12:08 PM",
+        "time_24": "12:08",
+        "latitude": 15.39,
+        "longitude": 119.54,
+        "depth_km": 32.0,
+        "magnitude": 1.8,
+        "location": "040km S 82Â° W of Palauig (Zambales)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.54,
+          15.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "11:49 AM",
+        "time_24": "11:49",
+        "latitude": 9.16,
+        "longitude": 121.7,
+        "depth_km": 36.0,
+        "magnitude": 1.9,
+        "location": "072km S 50Â° E of Cagayancillo (Palawan)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.7,
+          9.16
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "11:41 AM",
+        "time_24": "11:41",
+        "latitude": 5.6,
+        "longitude": 125.35,
+        "depth_km": 19.0,
+        "magnitude": 2.8,
+        "location": "019km S 12Â° E of Glan (Sarangani)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.35,
+          5.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "11:34 AM",
+        "time_24": "11:34",
+        "latitude": 9.23,
+        "longitude": 125.84,
+        "depth_km": 27.0,
+        "magnitude": 1.5,
+        "location": "014km S 77Â° W of Madrid (Surigao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.84,
+          9.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "11:00 AM",
+        "time_24": "11:00",
+        "latitude": 5.91,
+        "longitude": 126.02,
+        "depth_km": 136.0,
+        "magnitude": 2.3,
+        "location": "042km East of Jose Abad Santos (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.02,
+          5.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "09:44 AM",
+        "time_24": "09:44",
+        "latitude": 5.72,
+        "longitude": 126.96,
+        "depth_km": 15.0,
+        "magnitude": 2.6,
+        "location": "143km S 44Â° E of Governor Generoso (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.96,
+          5.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "09:19 AM",
+        "time_24": "09:19",
+        "latitude": 15.34,
+        "longitude": 119.92,
+        "depth_km": 39.0,
+        "magnitude": 1.4,
+        "location": "006km N 76Â° W of Iba (Zambales)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          15.34
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -248,17 +448,17 @@
         "date": "17 December 2026",
         "time": "02:47 AM",
         "time_24": "02:47",
-        "latitude": 13.84,
-        "longitude": 120.92,
-        "depth_km": 32.0,
-        "magnitude": 1.6,
-        "location": "001km S 09Â° E of San Luis (Batangas)"
+        "latitude": 14.04,
+        "longitude": 120.99,
+        "depth_km": 3.0,
+        "magnitude": 1.5,
+        "location": "003km N 11Â° W of Taal Volcano Island (San Nicolas / Talisay) (Batangas)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.92,
-          13.84
+          120.99,
+          14.04
         ]
       }
     },
@@ -528,17 +728,17 @@
         "date": "16 December 2026",
         "time": "07:51 PM",
         "time_24": "19:51",
-        "latitude": 8.92,
-        "longitude": 126.7,
-        "depth_km": 10.0,
-        "magnitude": 4.9,
-        "location": "043km N 89Â° E of Cagwait (Surigao Del Sur)"
+        "latitude": 8.99,
+        "longitude": 126.53,
+        "depth_km": 13.0,
+        "magnitude": 4.8,
+        "location": "026km N 72Â° E of Cagwait (Surigao Del Sur)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.7,
-          8.92
+          126.53,
+          8.99
         ]
       }
     },
@@ -588,17 +788,17 @@
         "date": "16 December 2026",
         "time": "06:14 PM",
         "time_24": "18:14",
-        "latitude": 12.44,
-        "longitude": 123.61,
-        "depth_km": 87.0,
-        "magnitude": 1.5,
-        "location": "008km N 11Â° W of City Of Masbate (Masbate)"
+        "latitude": 12.35,
+        "longitude": 123.77,
+        "depth_km": 8.0,
+        "magnitude": 2.4,
+        "location": "016km S 83Â° E of City Of Masbate (Masbate)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.61,
-          12.44
+          123.77,
+          12.35
         ]
       }
     },
@@ -608,17 +808,17 @@
         "date": "16 December 2026",
         "time": "05:48 PM",
         "time_24": "17:48",
-        "latitude": 9.23,
-        "longitude": 125.64,
-        "depth_km": 29.0,
-        "magnitude": 1.9,
-        "location": "010km S 65Â° E of Santiago (Agusan Del Norte)"
+        "latitude": 9.32,
+        "longitude": 125.6,
+        "depth_km": 11.0,
+        "magnitude": 2.2,
+        "location": "008km N 39Â° E of Santiago (Agusan Del Norte)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.64,
-          9.23
+          125.6,
+          9.32
         ]
       }
     },
@@ -628,17 +828,17 @@
         "date": "16 December 2026",
         "time": "05:02 PM",
         "time_24": "17:02",
-        "latitude": 9.64,
-        "longitude": 125.92,
-        "depth_km": 151.0,
+        "latitude": 9.65,
+        "longitude": 125.74,
+        "depth_km": 138.0,
         "magnitude": 2.3,
-        "location": "005km N 60Â° W of Socorro (Surigao Del Norte)"
+        "location": "007km N 39Â° E of Gigaquit (Surigao Del Norte)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.92,
-          9.64
+          125.74,
+          9.65
         ]
       }
     },
@@ -668,17 +868,17 @@
         "date": "16 December 2026",
         "time": "03:05 PM",
         "time_24": "15:05",
-        "latitude": 6.24,
-        "longitude": 127.11,
-        "depth_km": 97.0,
-        "magnitude": 2.5,
-        "location": "115km S 39Â° E of Tarragona (Davao Oriental)"
+        "latitude": 6.3,
+        "longitude": 127.02,
+        "depth_km": 66.0,
+        "magnitude": 2.6,
+        "location": "104km S 37Â° E of Tarragona (Davao Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          127.11,
-          6.24
+          127.02,
+          6.3
         ]
       }
     },
@@ -709,15 +909,15 @@
         "time": "12:25 PM",
         "time_24": "12:25",
         "latitude": 11.18,
-        "longitude": 124.18,
-        "depth_km": 9.0,
+        "longitude": 124.16,
+        "depth_km": 10.0,
         "magnitude": 2.5,
-        "location": "026km N 56Â° E of City Of Bogo (Cebu)"
+        "location": "025km N 53Â° E of City Of Bogo (Cebu)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          124.18,
+          124.16,
           11.18
         ]
       }
@@ -768,17 +968,17 @@
         "date": "16 December 2026",
         "time": "11:34 AM",
         "time_24": "11:34",
-        "latitude": 9.46,
-        "longitude": 122.51,
-        "depth_km": 19.0,
+        "latitude": 9.33,
+        "longitude": 122.56,
+        "depth_km": 20.0,
         "magnitude": 1.8,
-        "location": "016km S 16Â° E of Hinoba-an (Negros Occidental)"
+        "location": "012km S 48Â° W of Basay (Negros Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          122.51,
-          9.46
+          122.56,
+          9.33
         ]
       }
     },
@@ -790,9 +990,9 @@
         "time_24": "10:29",
         "latitude": 8.5,
         "longitude": 126.56,
-        "depth_km": 22.0,
-        "magnitude": 2.0,
-        "location": "029km N 59Â° E of Hinatuan (Surigao Del Sur)"
+        "depth_km": 21.0,
+        "magnitude": 2.1,
+        "location": "029km N 58Â° E of Hinatuan (Surigao Del Sur)"
       },
       "geometry": {
         "type": "Point",
