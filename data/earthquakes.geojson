@@ -1,7 +1,187 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-16T19:45:59.732386+00:00",
+  "generated_at": "2026-12-17T01:08:06.681352+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "06:02 AM",
+        "time_24": "06:02",
+        "latitude": 17.26,
+        "longitude": 119.91,
+        "depth_km": 9.0,
+        "magnitude": 3.6,
+        "location": "057km S 86Â° W of Santiago (Ilocos Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.91,
+          17.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "05:36 AM",
+        "time_24": "05:36",
+        "latitude": 5.79,
+        "longitude": 126.44,
+        "depth_km": 50.0,
+        "magnitude": 2.0,
+        "location": "089km S 81Â° E of Jose Abad Santos (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.44,
+          5.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "05:04 AM",
+        "time_24": "05:04",
+        "latitude": 12.34,
+        "longitude": 123.9,
+        "depth_km": 26.0,
+        "magnitude": 1.9,
+        "location": "016km S 57Â° E of Batuan (Masbate)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.9,
+          12.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "04:46 AM",
+        "time_24": "04:46",
+        "latitude": 11.29,
+        "longitude": 124.59,
+        "depth_km": 6.0,
+        "magnitude": 1.6,
+        "location": "005km S 89Â° W of Capoocan (Leyte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.59,
+          11.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "04:17 AM",
+        "time_24": "04:17",
+        "latitude": 5.51,
+        "longitude": 125.4,
+        "depth_km": 33.0,
+        "magnitude": 2.4,
+        "location": "009km N 63Â° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.4,
+          5.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "04:11 AM",
+        "time_24": "04:11",
+        "latitude": 9.24,
+        "longitude": 122.81,
+        "depth_km": 18.0,
+        "magnitude": 2.3,
+        "location": "012km S 28Â° W of Santa Catalina (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.81,
+          9.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "04:03 AM",
+        "time_24": "04:03",
+        "latitude": 11.96,
+        "longitude": 125.02,
+        "depth_km": 27.0,
+        "magnitude": 2.2,
+        "location": "010km S 01Â° W of San Jose De Buan (Samar)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.02,
+          11.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "03:49 AM",
+        "time_24": "03:49",
+        "latitude": 6.43,
+        "longitude": 125.23,
+        "depth_km": 26.0,
+        "magnitude": 2.1,
+        "location": "007km N 38Â° W of Malungon (Sarangani)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.23,
+          6.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "17 December 2026",
+        "time": "03:42 AM",
+        "time_24": "03:42",
+        "latitude": 11.03,
+        "longitude": 123.97,
+        "depth_km": 4.0,
+        "magnitude": 1.9,
+        "location": "006km S 30Â° W of City Of Bogo (Cebu)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.97,
+          11.03
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
