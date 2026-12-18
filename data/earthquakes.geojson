@@ -1,7 +1,87 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-17T22:53:36.767009+00:00",
+  "generated_at": "2026-12-18T01:56:51.605907+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "18 December 2026",
+        "time": "09:42 AM",
+        "time_24": "09:42",
+        "latitude": 13.71,
+        "longitude": 120.57,
+        "depth_km": 78.0,
+        "magnitude": 1.8,
+        "location": "015km S 25Â° W of Calatagan (Batangas)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.57,
+          13.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "18 December 2026",
+        "time": "08:32 AM",
+        "time_24": "08:32",
+        "latitude": 18.05,
+        "longitude": 121.68,
+        "depth_km": 16.0,
+        "magnitude": 1.5,
+        "location": "004km S 76Â° E of Gattaran (Cagayan)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.68,
+          18.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "18 December 2026",
+        "time": "08:15 AM",
+        "time_24": "08:15",
+        "latitude": 5.4,
+        "longitude": 125.0,
+        "depth_km": 19.0,
+        "magnitude": 2.9,
+        "location": "046km S 88Â° W of Balut Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.0,
+          5.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "18 December 2026",
+        "time": "06:48 AM",
+        "time_24": "06:48",
+        "latitude": 18.57,
+        "longitude": 121.03,
+        "depth_km": 35.0,
+        "magnitude": 1.4,
+        "location": "004km N 83Â° E of Santa Praxedes (Cagayan)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.03,
+          18.57
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -748,17 +828,17 @@
         "date": "17 December 2026",
         "time": "05:29 PM",
         "time_24": "17:29",
-        "latitude": 17.69,
-        "longitude": 120.55,
-        "depth_km": 8.0,
-        "magnitude": 2.0,
-        "location": "012km N 35Â° W of Bangued (Abra)"
+        "latitude": 17.7,
+        "longitude": 120.57,
+        "depth_km": 5.0,
+        "magnitude": 2.2,
+        "location": "013km N 22Â° W of Bangued (Abra)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.55,
-          17.69
+          120.57,
+          17.7
         ]
       }
     },
