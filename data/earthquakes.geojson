@@ -1,7 +1,187 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-19T21:01:40.883467+00:00",
+  "generated_at": "2026-12-19T23:50:01.830258+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "06:56 AM",
+        "time_24": "06:56",
+        "latitude": 11.12,
+        "longitude": 124.78,
+        "depth_km": 3.0,
+        "magnitude": 2.0,
+        "location": "008km S 01Â° W of Jaro (Leyte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.78,
+          11.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "06:19 AM",
+        "time_24": "06:19",
+        "latitude": 9.98,
+        "longitude": 125.96,
+        "depth_km": 13.0,
+        "magnitude": 3.5,
+        "location": "006km N 64Â° W of San Benito (Surigao Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.96,
+          9.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "06:05 AM",
+        "time_24": "06:05",
+        "latitude": 9.68,
+        "longitude": 126.49,
+        "depth_km": 33.0,
+        "magnitude": 1.4,
+        "location": "038km S 72Â° E of General Luna (Surigao Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.49,
+          9.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "05:59 AM",
+        "time_24": "05:59",
+        "latitude": 5.65,
+        "longitude": 125.4,
+        "depth_km": 31.0,
+        "magnitude": 2.1,
+        "location": "021km N 24Â° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.4,
+          5.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "05:57 AM",
+        "time_24": "05:57",
+        "latitude": 9.67,
+        "longitude": 126.2,
+        "depth_km": 7.0,
+        "magnitude": 1.9,
+        "location": "013km S 23Â° E of General Luna (Surigao Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.2,
+          9.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "05:43 AM",
+        "time_24": "05:43",
+        "latitude": 14.22,
+        "longitude": 124.72,
+        "depth_km": 9.0,
+        "magnitude": 3.0,
+        "location": "071km N 66Â° E of Bagamanoc (Catanduanes)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.72,
+          14.22
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "05:25 AM",
+        "time_24": "05:25",
+        "latitude": 11.24,
+        "longitude": 126.15,
+        "depth_km": 12.0,
+        "magnitude": 2.6,
+        "location": "050km N 72Â° E of Mercedes (Eastern Samar)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.15,
+          11.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "04:59 AM",
+        "time_24": "04:59",
+        "latitude": 11.78,
+        "longitude": 124.23,
+        "depth_km": 4.0,
+        "magnitude": 2.7,
+        "location": "013km S 89Â° W of Maripipi (Biliran)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.23,
+          11.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "04:53 AM",
+        "time_24": "04:53",
+        "latitude": 16.95,
+        "longitude": 120.19,
+        "depth_km": 22.0,
+        "magnitude": 2.4,
+        "location": "023km N 63Â° W of Luna (La Union)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.19,
+          16.95
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
