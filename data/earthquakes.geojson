@@ -1,7 +1,147 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-19T17:55:34.252610+00:00",
+  "generated_at": "2026-12-19T21:01:40.883467+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "04:40 AM",
+        "time_24": "04:40",
+        "latitude": 7.26,
+        "longitude": 126.04,
+        "depth_km": 21.0,
+        "magnitude": 1.6,
+        "location": "011km S 55Â° W of Maragusan (Davao De Oro)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.04,
+          7.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "04:21 AM",
+        "time_24": "04:21",
+        "latitude": 11.3,
+        "longitude": 124.58,
+        "depth_km": 14.0,
+        "magnitude": 1.8,
+        "location": "007km N 80Â° W of Capoocan (Leyte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.58,
+          11.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "03:10 AM",
+        "time_24": "03:10",
+        "latitude": 6.76,
+        "longitude": 123.75,
+        "depth_km": 14.0,
+        "magnitude": 2.8,
+        "location": "039km N 64Â° W of Lebak (Sultan Kudarat)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.75,
+          6.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "02:57 AM",
+        "time_24": "02:57",
+        "latitude": 5.73,
+        "longitude": 126.28,
+        "depth_km": 131.0,
+        "magnitude": 2.8,
+        "location": "073km S 74Â° E of Jose Abad Santos (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.28,
+          5.73
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "02:25 AM",
+        "time_24": "02:25",
+        "latitude": 15.93,
+        "longitude": 119.97,
+        "depth_km": 22.0,
+        "magnitude": 1.4,
+        "location": "011km S 53Â° E of Dasol (Pangasinan)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.97,
+          15.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "02:06 AM",
+        "time_24": "02:06",
+        "latitude": 15.47,
+        "longitude": 120.06,
+        "depth_km": 33.0,
+        "magnitude": 1.4,
+        "location": "013km S 58Â° E of Masinloc (Zambales)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.06,
+          15.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "20 December 2026",
+        "time": "01:48 AM",
+        "time_24": "01:48",
+        "latitude": 18.54,
+        "longitude": 121.1,
+        "depth_km": 20.0,
+        "magnitude": 1.9,
+        "location": "007km S 11Â° E of Claveria (Cagayan)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.1,
+          18.54
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -88,17 +228,17 @@
         "date": "20 December 2026",
         "time": "01:28 AM",
         "time_24": "01:28",
-        "latitude": 15.04,
-        "longitude": 120.45,
-        "depth_km": 33.0,
-        "magnitude": 1.4,
-        "location": "010km S 69Â° W of Porac (Pampanga)"
+        "latitude": 15.03,
+        "longitude": 120.44,
+        "depth_km": 5.0,
+        "magnitude": 1.8,
+        "location": "012km N 58Â° W of Floridablanca (Pampanga)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.45,
-          15.04
+          120.44,
+          15.03
         ]
       }
     },
