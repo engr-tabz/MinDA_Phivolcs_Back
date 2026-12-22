@@ -1,7 +1,567 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-22T18:28:20.511719+00:00",
+  "generated_at": "2026-12-22T23:29:26.364160+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "06:25 AM",
+        "time_24": "06:25",
+        "latitude": 10.42,
+        "longitude": 123.21,
+        "depth_km": 7.0,
+        "magnitude": 2.1,
+        "location": "004km N 12Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.21,
+          10.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "06:14 AM",
+        "time_24": "06:14",
+        "latitude": 10.44,
+        "longitude": 123.25,
+        "depth_km": 3.0,
+        "magnitude": 1.7,
+        "location": "006km N 32Â° E of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.25,
+          10.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "06:03 AM",
+        "time_24": "06:03",
+        "latitude": 10.4,
+        "longitude": 123.11,
+        "depth_km": 8.0,
+        "magnitude": 2.0,
+        "location": "012km N 84Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.11,
+          10.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "05:26 AM",
+        "time_24": "05:26",
+        "latitude": 10.55,
+        "longitude": 122.98,
+        "depth_km": 5.0,
+        "magnitude": 2.2,
+        "location": "009km S 51Â° W of Murcia (Negros Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.98,
+          10.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "05:20 AM",
+        "time_24": "05:20",
+        "latitude": 9.78,
+        "longitude": 126.68,
+        "depth_km": 33.0,
+        "magnitude": 2.0,
+        "location": "057km S 90Â° E of General Luna (Surigao Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.68,
+          9.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "05:11 AM",
+        "time_24": "05:11",
+        "latitude": 7.32,
+        "longitude": 126.79,
+        "depth_km": 5.0,
+        "magnitude": 2.9,
+        "location": "025km S 89Â° E of Caraga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.79,
+          7.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "05:10 AM",
+        "time_24": "05:10",
+        "latitude": 10.4,
+        "longitude": 123.12,
+        "depth_km": 10.0,
+        "magnitude": 2.9,
+        "location": "010km N 81Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.12,
+          10.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "05:04 AM",
+        "time_24": "05:04",
+        "latitude": 10.38,
+        "longitude": 123.24,
+        "depth_km": 2.0,
+        "magnitude": 1.6,
+        "location": "004km S 74Â° E of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.24,
+          10.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "04:54 AM",
+        "time_24": "04:54",
+        "latitude": 10.32,
+        "longitude": 123.15,
+        "depth_km": 11.0,
+        "magnitude": 1.7,
+        "location": "011km N 56Â° E of Moises Padilla (Negros Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.15,
+          10.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "04:47 AM",
+        "time_24": "04:47",
+        "latitude": 12.56,
+        "longitude": 125.07,
+        "depth_km": 10.0,
+        "magnitude": 1.5,
+        "location": "005km N 75Â° W of Palapag (Northern Samar)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.07,
+          12.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "04:46 AM",
+        "time_24": "04:46",
+        "latitude": 10.41,
+        "longitude": 123.13,
+        "depth_km": 6.0,
+        "magnitude": 3.0,
+        "location": "009km N 74Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.13,
+          10.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "04:13 AM",
+        "time_24": "04:13",
+        "latitude": 10.42,
+        "longitude": 123.18,
+        "depth_km": 3.0,
+        "magnitude": 1.8,
+        "location": "006km N 45Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.18,
+          10.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "04:05 AM",
+        "time_24": "04:05",
+        "latitude": 2.58,
+        "longitude": 122.29,
+        "depth_km": 12.0,
+        "magnitude": 3.5,
+        "location": "351km S 35Â° E of South Ubian (Tawi-tawi)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.29,
+          2.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "03:55 AM",
+        "time_24": "03:55",
+        "latitude": 5.55,
+        "longitude": 125.07,
+        "depth_km": 11.0,
+        "magnitude": 1.9,
+        "location": "033km S 27Â° W of Glan (Sarangani)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.07,
+          5.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "03:53 AM",
+        "time_24": "03:53",
+        "latitude": 8.27,
+        "longitude": 123.36,
+        "depth_km": 18.0,
+        "magnitude": 2.3,
+        "location": "012km N 08Â° E of Dumingag (Zamboanga Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.36,
+          8.27
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "03:45 AM",
+        "time_24": "03:45",
+        "latitude": 10.41,
+        "longitude": 123.12,
+        "depth_km": 5.0,
+        "magnitude": 2.6,
+        "location": "011km N 79Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.12,
+          10.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "03:33 AM",
+        "time_24": "03:33",
+        "latitude": 20.38,
+        "longitude": 120.99,
+        "depth_km": 2.0,
+        "magnitude": 2.7,
+        "location": "092km N 87Â° W of Sabtang (Batanes)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.99,
+          20.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "03:19 AM",
+        "time_24": "03:19",
+        "latitude": 10.42,
+        "longitude": 123.15,
+        "depth_km": 4.0,
+        "magnitude": 1.7,
+        "location": "008km N 66Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.15,
+          10.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "03:12 AM",
+        "time_24": "03:12",
+        "latitude": 10.4,
+        "longitude": 123.16,
+        "depth_km": 5.0,
+        "magnitude": 2.1,
+        "location": "006km N 79Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.16,
+          10.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "03:11 AM",
+        "time_24": "03:11",
+        "latitude": 10.39,
+        "longitude": 123.2,
+        "depth_km": 4.0,
+        "magnitude": 1.4,
+        "location": "002km West of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.2,
+          10.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "03:04 AM",
+        "time_24": "03:04",
+        "latitude": 10.41,
+        "longitude": 123.11,
+        "depth_km": 7.0,
+        "magnitude": 1.7,
+        "location": "012km N 77Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.11,
+          10.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "02:52 AM",
+        "time_24": "02:52",
+        "latitude": 9.61,
+        "longitude": 126.27,
+        "depth_km": 33.0,
+        "magnitude": 2.2,
+        "location": "023km S 34Â° E of General Luna (Surigao Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.27,
+          9.61
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "02:45 AM",
+        "time_24": "02:45",
+        "latitude": 10.46,
+        "longitude": 123.19,
+        "depth_km": 4.0,
+        "magnitude": 2.0,
+        "location": "008km N 23Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.19,
+          10.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "02:41 AM",
+        "time_24": "02:41",
+        "latitude": 2.83,
+        "longitude": 125.67,
+        "depth_km": 29.0,
+        "magnitude": 3.7,
+        "location": "287km S 05Â° E of Balut Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.67,
+          2.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "02:31 AM",
+        "time_24": "02:31",
+        "latitude": 7.54,
+        "longitude": 126.55,
+        "depth_km": 13.0,
+        "magnitude": 2.2,
+        "location": "004km S 26Â° W of Baganga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.55,
+          7.54
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "02:29 AM",
+        "time_24": "02:29",
+        "latitude": 10.41,
+        "longitude": 123.1,
+        "depth_km": 8.0,
+        "magnitude": 1.9,
+        "location": "013km N 43Â° E of La Castellana (Negros Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.1,
+          10.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "02:27 AM",
+        "time_24": "02:27",
+        "latitude": 7.59,
+        "longitude": 126.62,
+        "depth_km": 19.0,
+        "magnitude": 1.9,
+        "location": "007km N 75Â° E of Baganga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.62,
+          7.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "23 December 2026",
+        "time": "02:15 AM",
+        "time_24": "02:15",
+        "latitude": 18.77,
+        "longitude": 120.95,
+        "depth_km": 23.0,
+        "magnitude": 1.7,
+        "location": "023km N 38Â° W of Claveria (Cagayan)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.95,
+          18.77
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -1092,7 +1652,7 @@
         "longitude": 123.16,
         "depth_km": 5.0,
         "magnitude": 4.3,
-        "location": "007km N 57Â° W of City Of Canlaon (Negros Oriental)"
+        "location": "007km N 58Â° W of City Of Canlaon (Negros Oriental)"
       },
       "geometry": {
         "type": "Point",
@@ -1469,7 +2029,7 @@
         "time": "04:07 AM",
         "time_24": "04:07",
         "latitude": 13.3,
-        "longitude": 125.73,
+        "longitude": 125.72,
         "depth_km": 26.0,
         "magnitude": 3.8,
         "location": "105km N 29Â° E of Mapanas (Northern Samar)"
@@ -1477,7 +2037,7 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.73,
+          125.72,
           13.3
         ]
       }
@@ -1568,17 +2128,17 @@
         "date": "22 December 2026",
         "time": "01:26 AM",
         "time_24": "01:26",
-        "latitude": 15.26,
-        "longitude": 120.29,
-        "depth_km": 81.0,
-        "magnitude": 1.7,
-        "location": "027km N 66Â° E of Cabangan (Zambales)"
+        "latitude": 15.24,
+        "longitude": 120.3,
+        "depth_km": 75.0,
+        "magnitude": 1.8,
+        "location": "028km S 89Â° W of Mabalacat City (Pampanga)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          120.29,
-          15.26
+          120.3,
+          15.24
         ]
       }
     },
