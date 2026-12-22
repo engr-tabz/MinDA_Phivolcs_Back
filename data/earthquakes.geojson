@@ -1,7 +1,127 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-22T04:17:24.164207+00:00",
+  "generated_at": "2026-12-22T11:49:59.049662+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "22 December 2026",
+        "time": "07:34 PM",
+        "time_24": "19:34",
+        "latitude": 8.44,
+        "longitude": 126.44,
+        "depth_km": 28.0,
+        "magnitude": 1.8,
+        "location": "014km N 52Â° E of Hinatuan (Surigao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.44,
+          8.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "22 December 2026",
+        "time": "07:29 PM",
+        "time_24": "19:29",
+        "latitude": 15.45,
+        "longitude": 119.86,
+        "depth_km": 33.0,
+        "magnitude": 1.7,
+        "location": "006km N 69Â° W of Palauig (Zambales)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.86,
+          15.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "22 December 2026",
+        "time": "07:05 PM",
+        "time_24": "19:05",
+        "latitude": 10.08,
+        "longitude": 125.92,
+        "depth_km": 31.0,
+        "magnitude": 1.6,
+        "location": "015km N 62Â° W of Santa Monica (Surigao Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.92,
+          10.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "22 December 2026",
+        "time": "03:46 PM",
+        "time_24": "15:46",
+        "latitude": 13.48,
+        "longitude": 120.37,
+        "depth_km": 27.0,
+        "magnitude": 1.6,
+        "location": "012km N 56Â° W of Paluan (Occidental Mindoro)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.37,
+          13.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "22 December 2026",
+        "time": "02:16 PM",
+        "time_24": "14:16",
+        "latitude": 12.51,
+        "longitude": 123.54,
+        "depth_km": 4.0,
+        "magnitude": 2.4,
+        "location": "007km N 51Â° E of Baleno (Masbate)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.54,
+          12.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "22 December 2026",
+        "time": "01:50 PM",
+        "time_24": "13:50",
+        "latitude": 9.29,
+        "longitude": 122.63,
+        "depth_km": 14.0,
+        "magnitude": 2.1,
+        "location": "019km S 70Â° W of Basay (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.63,
+          9.29
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -30,8 +150,8 @@
         "time_24": "11:04",
         "latitude": 11.14,
         "longitude": 124.14,
-        "depth_km": 10.0,
-        "magnitude": 3.8,
+        "depth_km": 11.0,
+        "magnitude": 3.6,
         "location": "020km N 59Â° E of City Of Bogo (Cebu)"
       },
       "geometry": {
@@ -448,17 +568,17 @@
         "date": "21 December 2026",
         "time": "10:36 PM",
         "time_24": "22:36",
-        "latitude": 8.64,
-        "longitude": 122.14,
-        "depth_km": 15.0,
-        "magnitude": 2.6,
-        "location": "077km N 34Â° W of Labason (Zamboanga Del Norte)"
+        "latitude": 8.81,
+        "longitude": 122.13,
+        "depth_km": 32.0,
+        "magnitude": 2.8,
+        "location": "093km N 28Â° W of Labason (Zamboanga Del Norte)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          122.14,
-          8.64
+          122.13,
+          8.81
         ]
       }
     },
@@ -568,17 +688,17 @@
         "date": "21 December 2026",
         "time": "08:32 PM",
         "time_24": "20:32",
-        "latitude": 11.78,
-        "longitude": 125.28,
-        "depth_km": 36.0,
-        "magnitude": 1.5,
-        "location": "019km N 80Â° W of San Julian (Eastern Samar)"
+        "latitude": 11.84,
+        "longitude": 125.34,
+        "depth_km": 28.0,
+        "magnitude": 1.7,
+        "location": "016km N 52Â° W of San Julian (Eastern Samar)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.28,
-          11.78
+          125.34,
+          11.84
         ]
       }
     },
