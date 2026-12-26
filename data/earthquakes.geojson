@@ -1,7 +1,87 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-26T19:01:05.816148+00:00",
+  "generated_at": "2026-12-26T22:43:59.666464+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "27 December 2026",
+        "time": "04:23 AM",
+        "time_24": "04:23",
+        "latitude": 13.43,
+        "longitude": 124.03,
+        "depth_km": 33.0,
+        "magnitude": 2.1,
+        "location": "020km S 22Â° W of San Andres (Catanduanes)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.03,
+          13.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "27 December 2026",
+        "time": "04:16 AM",
+        "time_24": "04:16",
+        "latitude": 10.94,
+        "longitude": 121.91,
+        "depth_km": 33.0,
+        "magnitude": 2.1,
+        "location": "010km N 70Â° W of Patnongon (Antique)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.91,
+          10.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "27 December 2026",
+        "time": "03:56 AM",
+        "time_24": "03:56",
+        "latitude": 12.89,
+        "longitude": 120.37,
+        "depth_km": 25.0,
+        "magnitude": 1.8,
+        "location": "043km S 61Â° W of Santa Cruz (Occidental Mindoro)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.37,
+          12.89
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "27 December 2026",
+        "time": "03:06 AM",
+        "time_24": "03:06",
+        "latitude": 13.83,
+        "longitude": 120.32,
+        "depth_km": 48.0,
+        "magnitude": 2.0,
+        "location": "014km N 30Â° E of Looc (Occidental Mindoro)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.32,
+          13.83
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -948,17 +1028,17 @@
         "date": "26 December 2026",
         "time": "07:23 AM",
         "time_24": "07:23",
-        "latitude": 7.43,
-        "longitude": 125.7,
-        "depth_km": 50.0,
-        "magnitude": 1.4,
-        "location": "002km S 16Â° E of Braulio E. Dujali (Davao Del Norte)"
+        "latitude": 7.5,
+        "longitude": 125.75,
+        "depth_km": 53.0,
+        "magnitude": 2.0,
+        "location": "005km S 03Â° W of Asuncion (Davao Del Norte)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.7,
-          7.43
+          125.75,
+          7.5
         ]
       }
     },
@@ -968,17 +1048,17 @@
         "date": "26 December 2026",
         "time": "07:15 AM",
         "time_24": "07:15",
-        "latitude": 9.67,
-        "longitude": 126.22,
-        "depth_km": 32.0,
-        "magnitude": 1.4,
-        "location": "015km S 29Â° E of General Luna (Surigao Del Norte)"
+        "latitude": 9.66,
+        "longitude": 126.3,
+        "depth_km": 35.0,
+        "magnitude": 1.9,
+        "location": "021km S 48Â° E of General Luna (Surigao Del Norte)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.22,
-          9.67
+          126.3,
+          9.66
         ]
       }
     },
@@ -1128,17 +1208,17 @@
         "date": "26 December 2026",
         "time": "04:33 AM",
         "time_24": "04:33",
-        "latitude": 5.87,
-        "longitude": 125.3,
-        "depth_km": 17.0,
+        "latitude": 5.58,
+        "longitude": 125.4,
+        "depth_km": 29.0,
         "magnitude": 2.6,
-        "location": "011km S 06Â° E of Malapatan (Sarangani)"
+        "location": "015km N 33Â° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.3,
-          5.87
+          125.4,
+          5.58
         ]
       }
     },
