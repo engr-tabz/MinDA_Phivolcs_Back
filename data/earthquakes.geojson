@@ -1,7 +1,87 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-26T22:43:59.666464+00:00",
+  "generated_at": "2026-12-27T01:58:45.611523+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "27 December 2026",
+        "time": "09:43 AM",
+        "time_24": "09:43",
+        "latitude": 4.63,
+        "longitude": 125.75,
+        "depth_km": 95.0,
+        "magnitude": 2.4,
+        "location": "094km S 23Â° E of Balut Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.75,
+          4.63
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "27 December 2026",
+        "time": "08:35 AM",
+        "time_24": "08:35",
+        "latitude": 5.74,
+        "longitude": 125.04,
+        "depth_km": 29.0,
+        "magnitude": 1.6,
+        "location": "014km S 19Â° E of Maasim (Sarangani)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.04,
+          5.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "27 December 2026",
+        "time": "08:33 AM",
+        "time_24": "08:33",
+        "latitude": 5.62,
+        "longitude": 125.33,
+        "depth_km": 29.0,
+        "magnitude": 1.5,
+        "location": "022km N 44Â° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.33,
+          5.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "27 December 2026",
+        "time": "07:01 AM",
+        "time_24": "07:01",
+        "latitude": 13.23,
+        "longitude": 119.92,
+        "depth_km": 40.0,
+        "magnitude": 2.7,
+        "location": "063km S 70Â° W of Paluan (Occidental Mindoro)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.92,
+          13.23
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -89,15 +169,15 @@
         "time": "02:45 AM",
         "time_24": "02:45",
         "latitude": 10.42,
-        "longitude": 123.19,
-        "depth_km": 7.0,
+        "longitude": 123.17,
+        "depth_km": 5.0,
         "magnitude": 1.4,
-        "location": "005km N 40Â° W of City Of Canlaon (Negros Oriental)"
+        "location": "007km N 57Â° W of City Of Canlaon (Negros Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.19,
+          123.17,
           10.42
         ]
       }
@@ -149,15 +229,15 @@
         "time": "01:12 AM",
         "time_24": "01:12",
         "latitude": 10.43,
-        "longitude": 123.2,
-        "depth_km": 7.0,
-        "magnitude": 1.6,
-        "location": "005km N 25Â° W of City Of Canlaon (Negros Oriental)"
+        "longitude": 123.18,
+        "depth_km": 6.0,
+        "magnitude": 1.3,
+        "location": "006km N 38Â° W of City Of Canlaon (Negros Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.2,
+          123.18,
           10.43
         ]
       }
@@ -168,17 +248,17 @@
         "date": "27 December 2026",
         "time": "12:58 AM",
         "time_24": "00:58",
-        "latitude": 10.57,
-        "longitude": 123.13,
-        "depth_km": 33.0,
-        "magnitude": 1.5,
-        "location": "022km N 25Â° W of City Of Canlaon (Negros Oriental)"
+        "latitude": 10.43,
+        "longitude": 123.19,
+        "depth_km": 5.0,
+        "magnitude": 2.0,
+        "location": "006km N 34Â° W of City Of Canlaon (Negros Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.13,
-          10.57
+          123.19,
+          10.43
         ]
       }
     },
