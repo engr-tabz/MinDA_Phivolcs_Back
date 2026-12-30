@@ -1,7 +1,447 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-30T16:36:21.438055+00:00",
+  "generated_at": "2026-12-30T22:28:48.238301+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "06:14 AM",
+        "time_24": "06:14",
+        "latitude": 17.87,
+        "longitude": 120.47,
+        "depth_km": 23.0,
+        "magnitude": 1.8,
+        "location": "002km N 71Â° E of Sinait (Ilocos Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.47,
+          17.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "05:37 AM",
+        "time_24": "05:37",
+        "latitude": 8.6,
+        "longitude": 126.58,
+        "depth_km": 11.0,
+        "magnitude": 1.9,
+        "location": "037km N 46Â° E of Hinatuan (Surigao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.58,
+          8.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "05:33 AM",
+        "time_24": "05:33",
+        "latitude": 9.43,
+        "longitude": 121.98,
+        "depth_km": 24.0,
+        "magnitude": 2.0,
+        "location": "056km S 71Â° W of Hinoba-an (Negros Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.98,
+          9.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "05:15 AM",
+        "time_24": "05:15",
+        "latitude": 10.41,
+        "longitude": 123.23,
+        "depth_km": 32.0,
+        "magnitude": 1.3,
+        "location": "002km N 28Â° E of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.23,
+          10.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "04:49 AM",
+        "time_24": "04:49",
+        "latitude": 10.39,
+        "longitude": 123.14,
+        "depth_km": 5.0,
+        "magnitude": 2.3,
+        "location": "008km N 84Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.14,
+          10.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "04:28 AM",
+        "time_24": "04:28",
+        "latitude": 9.94,
+        "longitude": 126.11,
+        "depth_km": 33.0,
+        "magnitude": 1.8,
+        "location": "002km N 87Â° E of San Isidro (Surigao Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.11,
+          9.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "04:25 AM",
+        "time_24": "04:25",
+        "latitude": 13.09,
+        "longitude": 120.32,
+        "depth_km": 18.0,
+        "magnitude": 1.6,
+        "location": "034km S 63Â° W of Mamburao (Occidental Mindoro)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.32,
+          13.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "03:58 AM",
+        "time_24": "03:58",
+        "latitude": 10.43,
+        "longitude": 123.17,
+        "depth_km": 33.0,
+        "magnitude": 1.6,
+        "location": "007km N 45Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.17,
+          10.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "03:42 AM",
+        "time_24": "03:42",
+        "latitude": 9.49,
+        "longitude": 126.19,
+        "depth_km": 47.0,
+        "magnitude": 2.0,
+        "location": "023km N 01Â° E of Cortes (Surigao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.19,
+          9.49
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "03:04 AM",
+        "time_24": "03:04",
+        "latitude": 10.39,
+        "longitude": 123.17,
+        "depth_km": 3.0,
+        "magnitude": 2.3,
+        "location": "005km N 83Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.17,
+          10.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "02:59 AM",
+        "time_24": "02:59",
+        "latitude": 8.79,
+        "longitude": 124.43,
+        "depth_km": 11.0,
+        "magnitude": 2.8,
+        "location": "022km N 07Â° E of Gitagum (Misamis Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.43,
+          8.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "02:56 AM",
+        "time_24": "02:56",
+        "latitude": 19.43,
+        "longitude": 121.21,
+        "depth_km": 35.0,
+        "magnitude": 1.5,
+        "location": "033km N 56Â° W of Calayan (Cagayan)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.21,
+          19.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "02:34 AM",
+        "time_24": "02:34",
+        "latitude": 9.13,
+        "longitude": 126.23,
+        "depth_km": 38.0,
+        "magnitude": 1.7,
+        "location": "009km N 47Â° E of City Of Tandag (Surigao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.23,
+          9.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "02:21 AM",
+        "time_24": "02:21",
+        "latitude": 6.96,
+        "longitude": 124.07,
+        "depth_km": 3.0,
+        "magnitude": 1.8,
+        "location": "011km S 62Â° W of Upi (Maguindanao Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.07,
+          6.96
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "02:00 AM",
+        "time_24": "02:00",
+        "latitude": 10.43,
+        "longitude": 123.16,
+        "depth_km": 2.0,
+        "magnitude": 3.4,
+        "location": "008km N 50Â° W of City Of Canlaon (Negros Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.16,
+          10.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "01:10 AM",
+        "time_24": "01:10",
+        "latitude": 15.5,
+        "longitude": 119.49,
+        "depth_km": 13.0,
+        "magnitude": 2.6,
+        "location": "046km N 80Â° W of Palauig (Zambales)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.49,
+          15.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "01:03 AM",
+        "time_24": "01:03",
+        "latitude": 18.54,
+        "longitude": 120.66,
+        "depth_km": 34.0,
+        "magnitude": 1.6,
+        "location": "003km N 28Â° E of Burgos (Ilocos Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.66,
+          18.54
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "12:58 AM",
+        "time_24": "00:58",
+        "latitude": 10.13,
+        "longitude": 124.99,
+        "depth_km": 2.0,
+        "magnitude": 1.5,
+        "location": "004km S 13Â° E of Malitbog (Southern Leyte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.99,
+          10.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "12:50 AM",
+        "time_24": "00:50",
+        "latitude": 9.2,
+        "longitude": 126.34,
+        "depth_km": 32.0,
+        "magnitude": 1.9,
+        "location": "019km S 62Â° E of Cortes (Surigao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.34,
+          9.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "12:45 AM",
+        "time_24": "00:45",
+        "latitude": 10.16,
+        "longitude": 124.97,
+        "depth_km": 5.0,
+        "magnitude": 2.1,
+        "location": "004km N 84Â° W of Malitbog (Southern Leyte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.97,
+          10.16
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "12:36 AM",
+        "time_24": "00:36",
+        "latitude": 7.58,
+        "longitude": 122.15,
+        "depth_km": 10.0,
+        "magnitude": 1.7,
+        "location": "002km S 74Â° E of Sirawai (Zamboanga Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          122.15,
+          7.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "31 December 2026",
+        "time": "12:25 AM",
+        "time_24": "00:25",
+        "latitude": 7.93,
+        "longitude": 124.35,
+        "depth_km": 37.0,
+        "magnitude": 2.2,
+        "location": "002km N 36Â° W of Mulondo (Lanao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.35,
+          7.93
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -188,17 +628,17 @@
         "date": "30 December 2026",
         "time": "08:58 PM",
         "time_24": "20:58",
-        "latitude": 10.35,
-        "longitude": 123.13,
-        "depth_km": 32.0,
-        "magnitude": 1.2,
-        "location": "010km S 66Â° W of City Of Canlaon (Negros Oriental)"
+        "latitude": 10.39,
+        "longitude": 123.17,
+        "depth_km": 4.0,
+        "magnitude": 2.4,
+        "location": "005km S 89Â° W of City Of Canlaon (Negros Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.13,
-          10.35
+          123.17,
+          10.39
         ]
       }
     },
@@ -309,15 +749,15 @@
         "time": "06:20 PM",
         "time_24": "18:20",
         "latitude": 10.38,
-        "longitude": 123.18,
+        "longitude": 123.19,
         "depth_km": 7.0,
-        "magnitude": 2.3,
-        "location": "004km S 85Â° W of City Of Canlaon (Negros Oriental)"
+        "magnitude": 2.9,
+        "location": "003km S 76Â° W of City Of Canlaon (Negros Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.18,
+          123.19,
           10.38
         ]
       }
@@ -368,17 +808,17 @@
         "date": "30 December 2026",
         "time": "05:46 PM",
         "time_24": "17:46",
-        "latitude": 10.43,
-        "longitude": 123.14,
-        "depth_km": 32.0,
-        "magnitude": 1.3,
-        "location": "010km N 56Â° W of City Of Canlaon (Negros Oriental)"
+        "latitude": 10.41,
+        "longitude": 123.17,
+        "depth_km": 5.0,
+        "magnitude": 2.3,
+        "location": "006km N 57Â° W of City Of Canlaon (Negros Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          123.14,
-          10.43
+          123.17,
+          10.41
         ]
       }
     },
@@ -868,17 +1308,17 @@
         "date": "30 December 2026",
         "time": "07:55 AM",
         "time_24": "07:55",
-        "latitude": 18.44,
+        "latitude": 18.5,
         "longitude": 120.99,
-        "depth_km": 34.0,
-        "magnitude": 1.7,
-        "location": "010km S 77Â° E of Adams (Ilocos Norte)"
+        "depth_km": 33.0,
+        "magnitude": 1.6,
+        "location": "007km S 03Â° W of Santa Praxedes (Cagayan)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
           120.99,
-          18.44
+          18.5
         ]
       }
     },
@@ -888,17 +1328,17 @@
         "date": "30 December 2026",
         "time": "07:16 AM",
         "time_24": "07:16",
-        "latitude": 5.59,
-        "longitude": 126.23,
-        "depth_km": 115.0,
-        "magnitude": 3.4,
-        "location": "073km S 61Â° E of Jose Abad Santos (Davao Occidental)"
+        "latitude": 5.34,
+        "longitude": 126.55,
+        "depth_km": 144.0,
+        "magnitude": 3.5,
+        "location": "119km S 58Â° E of Jose Abad Santos (Davao Occidental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.23,
-          5.59
+          126.55,
+          5.34
         ]
       }
     },
@@ -908,17 +1348,17 @@
         "date": "30 December 2026",
         "time": "06:40 AM",
         "time_24": "06:40",
-        "latitude": 3.08,
-        "longitude": 126.08,
-        "depth_km": 27.0,
-        "magnitude": 3.4,
-        "location": "268km S 16Â° E of Balut Island (Municipality Of Sarangani) (Davao Occidental)"
+        "latitude": 2.77,
+        "longitude": 126.76,
+        "depth_km": 32.0,
+        "magnitude": 3.6,
+        "location": "327km S 27Â° E of Balut Island (Municipality Of Sarangani) (Davao Occidental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.08,
-          3.08
+          126.76,
+          2.77
         ]
       }
     },
@@ -928,17 +1368,17 @@
         "date": "30 December 2026",
         "time": "05:30 AM",
         "time_24": "05:30",
-        "latitude": 6.34,
-        "longitude": 126.8,
-        "depth_km": 2.0,
-        "magnitude": 3.6,
-        "location": "087km S 67Â° E of Governor Generoso (Davao Oriental)"
+        "latitude": 6.26,
+        "longitude": 127.07,
+        "depth_km": 18.0,
+        "magnitude": 3.8,
+        "location": "111km S 38Â° E of Tarragona (Davao Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.8,
-          6.34
+          127.07,
+          6.26
         ]
       }
     },
@@ -948,17 +1388,17 @@
         "date": "30 December 2026",
         "time": "04:10 AM",
         "time_24": "04:10",
-        "latitude": 10.09,
-        "longitude": 126.17,
-        "depth_km": 35.0,
+        "latitude": 10.14,
+        "longitude": 126.09,
+        "depth_km": 4.0,
         "magnitude": 1.6,
-        "location": "013km N 52Â° E of Burgos (Surigao Del Norte)"
+        "location": "014km N 09Â° E of Burgos (Surigao Del Norte)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.17,
-          10.09
+          126.09,
+          10.14
         ]
       }
     },
@@ -1008,17 +1448,17 @@
         "date": "30 December 2026",
         "time": "03:20 AM",
         "time_24": "03:20",
-        "latitude": 5.73,
-        "longitude": 125.08,
-        "depth_km": 28.0,
+        "latitude": 5.65,
+        "longitude": 124.99,
+        "depth_km": 41.0,
         "magnitude": 2.3,
-        "location": "017km S 31Â° E of Maasim (Sarangani)"
+        "location": "023km S 03Â° W of Maasim (Sarangani)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.08,
-          5.73
+          124.99,
+          5.65
         ]
       }
     },
