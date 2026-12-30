@@ -1,7 +1,127 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-29T20:42:54.494570+00:00",
+  "generated_at": "2026-12-30T01:40:28.143566+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "30 December 2026",
+        "time": "08:55 AM",
+        "time_24": "08:55",
+        "latitude": 9.14,
+        "longitude": 125.65,
+        "depth_km": 3.0,
+        "magnitude": 1.8,
+        "location": "011km N 80Â° E of City Of Cabadbaran (Agusan Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.65,
+          9.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "30 December 2026",
+        "time": "08:39 AM",
+        "time_24": "08:39",
+        "latitude": 5.59,
+        "longitude": 125.31,
+        "depth_km": 34.0,
+        "magnitude": 2.5,
+        "location": "022km N 54Â° W of Sarangani Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.31,
+          5.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "30 December 2026",
+        "time": "07:55 AM",
+        "time_24": "07:55",
+        "latitude": 18.44,
+        "longitude": 120.99,
+        "depth_km": 34.0,
+        "magnitude": 1.7,
+        "location": "010km S 77Â° E of Adams (Ilocos Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.99,
+          18.44
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "30 December 2026",
+        "time": "07:16 AM",
+        "time_24": "07:16",
+        "latitude": 5.59,
+        "longitude": 126.23,
+        "depth_km": 115.0,
+        "magnitude": 3.4,
+        "location": "073km S 61Â° E of Jose Abad Santos (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.23,
+          5.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "30 December 2026",
+        "time": "06:40 AM",
+        "time_24": "06:40",
+        "latitude": 3.08,
+        "longitude": 126.08,
+        "depth_km": 27.0,
+        "magnitude": 3.4,
+        "location": "268km S 16Â° E of Balut Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.08,
+          3.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "30 December 2026",
+        "time": "05:30 AM",
+        "time_24": "05:30",
+        "latitude": 6.34,
+        "longitude": 126.8,
+        "depth_km": 2.0,
+        "magnitude": 3.6,
+        "location": "087km S 67Â° E of Governor Generoso (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.8,
+          6.34
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
