@@ -1,7 +1,267 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2026-12-31T18:07:43.486983+00:00",
+  "generated_at": "2026-12-31T23:34:56.311559+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "07:13 AM",
+        "time_24": "07:13",
+        "latitude": 9.24,
+        "longitude": 126.19,
+        "depth_km": 29.0,
+        "magnitude": 2.0,
+        "location": "004km S 09Â° W of Cortes (Surigao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.19,
+          9.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "07:00 AM",
+        "time_24": "07:00",
+        "latitude": 7.74,
+        "longitude": 127.11,
+        "depth_km": 23.0,
+        "magnitude": 2.5,
+        "location": "063km N 73Â° E of Baganga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.11,
+          7.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "06:52 AM",
+        "time_24": "06:52",
+        "latitude": 18.24,
+        "longitude": 120.05,
+        "depth_km": 123.0,
+        "magnitude": 3.1,
+        "location": "052km N 62Â° W of Currimao (Ilocos Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.05,
+          18.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "06:10 AM",
+        "time_24": "06:10",
+        "latitude": 15.58,
+        "longitude": 120.03,
+        "depth_km": 59.0,
+        "magnitude": 1.6,
+        "location": "009km N 57Â° E of Masinloc (Zambales)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.03,
+          15.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "06:05 AM",
+        "time_24": "06:05",
+        "latitude": 12.87,
+        "longitude": 123.05,
+        "depth_km": 8.0,
+        "magnitude": 2.1,
+        "location": "021km S 81Â° W of Claveria (Masbate)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.05,
+          12.87
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "04:58 AM",
+        "time_24": "04:58",
+        "latitude": 15.37,
+        "longitude": 119.41,
+        "depth_km": 13.0,
+        "magnitude": 2.7,
+        "location": "061km N 85Â° W of Iba (Zambales)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.41,
+          15.37
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "04:54 AM",
+        "time_24": "04:54",
+        "latitude": 10.95,
+        "longitude": 123.95,
+        "depth_km": 8.0,
+        "magnitude": 2.8,
+        "location": "011km S 16Â° W of City Of Bogo (Cebu)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.95,
+          10.95
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "04:32 AM",
+        "time_24": "04:32",
+        "latitude": 11.12,
+        "longitude": 124.17,
+        "depth_km": 5.0,
+        "magnitude": 1.8,
+        "location": "023km N 70Â° E of City Of Bogo (Cebu)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.17,
+          11.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "02:49 AM",
+        "time_24": "02:49",
+        "latitude": 18.97,
+        "longitude": 120.38,
+        "depth_km": 30.0,
+        "magnitude": 2.8,
+        "location": "058km N 29Â° W of Burgos (Ilocos Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.38,
+          18.97
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "02:18 AM",
+        "time_24": "02:18",
+        "latitude": 5.89,
+        "longitude": 124.46,
+        "depth_km": 19.0,
+        "magnitude": 2.0,
+        "location": "022km S 59Â° W of Kiamba (Sarangani)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.46,
+          5.89
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "02:10 AM",
+        "time_24": "02:10",
+        "latitude": 9.13,
+        "longitude": 126.3,
+        "depth_km": 32.0,
+        "magnitude": 1.4,
+        "location": "014km N 32Â° E of Tago (Surigao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.3,
+          9.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "02:10 AM",
+        "time_24": "02:10",
+        "latitude": 18.58,
+        "longitude": 121.46,
+        "depth_km": 74.0,
+        "magnitude": 2.1,
+        "location": "015km N 02Â° E of Abulug (Cagayan)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.46,
+          18.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "01 January 2027",
+        "time": "02:01 AM",
+        "time_24": "02:01",
+        "latitude": 9.62,
+        "longitude": 126.31,
+        "depth_km": 33.0,
+        "magnitude": 1.5,
+        "location": "024km S 43Â° E of General Luna (Surigao Del Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.31,
+          9.62
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -228,17 +488,17 @@
         "date": "31 December 2026",
         "time": "09:22 PM",
         "time_24": "21:22",
-        "latitude": 11.15,
-        "longitude": 126.53,
-        "depth_km": 10.0,
+        "latitude": 11.14,
+        "longitude": 126.45,
+        "depth_km": 3.0,
         "magnitude": 4.3,
-        "location": "089km N 86Â° E of Mercedes (Eastern Samar)"
+        "location": "081km N 87Â° E of Mercedes (Eastern Samar)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.53,
-          11.15
+          126.45,
+          11.14
         ]
       }
     },
@@ -668,17 +928,17 @@
         "date": "31 December 2026",
         "time": "08:15 AM",
         "time_24": "08:15",
-        "latitude": 5.65,
-        "longitude": 125.16,
-        "depth_km": 32.0,
+        "latitude": 5.91,
+        "longitude": 125.3,
+        "depth_km": 5.0,
         "magnitude": 2.8,
-        "location": "020km S 13Â° W of Glan (Sarangani)"
+        "location": "007km S 13Â° E of Malapatan (Sarangani)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.16,
-          5.65
+          125.3,
+          5.91
         ]
       }
     },
@@ -928,17 +1188,17 @@
         "date": "31 December 2026",
         "time": "03:42 AM",
         "time_24": "03:42",
-        "latitude": 9.49,
-        "longitude": 126.19,
-        "depth_km": 47.0,
-        "magnitude": 2.0,
-        "location": "023km N 01Â° E of Cortes (Surigao Del Sur)"
+        "latitude": 9.34,
+        "longitude": 126.28,
+        "depth_km": 19.0,
+        "magnitude": 2.1,
+        "location": "012km N 53Â° E of Cortes (Surigao Del Sur)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.19,
-          9.49
+          126.28,
+          9.34
         ]
       }
     },
