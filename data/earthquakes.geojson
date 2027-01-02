@@ -1,7 +1,267 @@
 {
   "type": "FeatureCollection",
-  "generated_at": "2027-01-01T20:30:46.852461+00:00",
+  "generated_at": "2027-01-02T01:34:29.284614+00:00",
   "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "09:17 AM",
+        "time_24": "09:17",
+        "latitude": 5.4,
+        "longitude": 125.23,
+        "depth_km": 34.0,
+        "magnitude": 3.1,
+        "location": "022km S 86Â° W of Balut Island (Municipality Of Sarangani) (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.23,
+          5.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "08:48 AM",
+        "time_24": "08:48",
+        "latitude": 7.43,
+        "longitude": 127.74,
+        "depth_km": 17.0,
+        "magnitude": 2.7,
+        "location": "132km S 83Â° E of Baganga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.74,
+          7.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "08:37 AM",
+        "time_24": "08:37",
+        "latitude": 18.65,
+        "longitude": 120.79,
+        "depth_km": 6.0,
+        "magnitude": 1.5,
+        "location": "010km N 01Â° E of Pagudpud (Ilocos Norte)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.79,
+          18.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "08:19 AM",
+        "time_24": "08:19",
+        "latitude": 7.71,
+        "longitude": 127.26,
+        "depth_km": 10.0,
+        "magnitude": 3.6,
+        "location": "079km N 79Â° E of Baganga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.26,
+          7.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "08:11 AM",
+        "time_24": "08:11",
+        "latitude": 7.74,
+        "longitude": 127.05,
+        "depth_km": 18.0,
+        "magnitude": 2.4,
+        "location": "057km N 72Â° E of Baganga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.05,
+          7.74
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "07:01 AM",
+        "time_24": "07:01",
+        "latitude": 15.52,
+        "longitude": 121.26,
+        "depth_km": 4.0,
+        "magnitude": 2.0,
+        "location": "011km N 51Â° W of Gabaldon (Nueva Ecija)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.26,
+          15.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "07:01 AM",
+        "time_24": "07:01",
+        "latitude": 7.59,
+        "longitude": 126.86,
+        "depth_km": 6.0,
+        "magnitude": 4.9,
+        "location": "033km N 87Â° E of Baganga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.86,
+          7.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "06:44 AM",
+        "time_24": "06:44",
+        "latitude": 8.02,
+        "longitude": 125.37,
+        "depth_km": 20.0,
+        "magnitude": 1.5,
+        "location": "010km S 49Â° E of Cabanglasan (Bukidnon)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.37,
+          8.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "06:40 AM",
+        "time_24": "06:40",
+        "latitude": 9.39,
+        "longitude": 125.99,
+        "depth_km": 30.0,
+        "magnitude": 1.5,
+        "location": "005km N 67Â° E of Carrascal (Surigao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.99,
+          9.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "05:41 AM",
+        "time_24": "05:41",
+        "latitude": 7.62,
+        "longitude": 126.6,
+        "depth_km": 30.0,
+        "magnitude": 1.8,
+        "location": "007km N 46Â° E of Baganga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.6,
+          7.62
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "05:36 AM",
+        "time_24": "05:36",
+        "latitude": 7.34,
+        "longitude": 126.65,
+        "depth_km": 20.0,
+        "magnitude": 1.7,
+        "location": "010km N 84Â° E of Caraga (Davao Oriental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.65,
+          7.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "05:32 AM",
+        "time_24": "05:32",
+        "latitude": 7.58,
+        "longitude": 124.79,
+        "depth_km": 34.0,
+        "magnitude": 1.8,
+        "location": "009km S 47Â° E of Wao (Lanao Del Sur)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.79,
+          7.58
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "date": "02 January 2027",
+        "time": "05:06 AM",
+        "time_24": "05:06",
+        "latitude": 5.5,
+        "longitude": 125.95,
+        "depth_km": 121.0,
+        "magnitude": 2.2,
+        "location": "057km S 37Â° E of Jose Abad Santos (Davao Occidental)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.95,
+          5.5
+        ]
+      }
+    },
     {
       "type": "Feature",
       "properties": {
@@ -788,17 +1048,17 @@
         "date": "01 January 2027",
         "time": "09:53 AM",
         "time_24": "09:53",
-        "latitude": 8.71,
-        "longitude": 124.85,
-        "depth_km": 9.0,
-        "magnitude": 2.8,
-        "location": "009km S 64Â° E of Balingasag (Misamis Oriental)"
+        "latitude": 8.68,
+        "longitude": 124.83,
+        "depth_km": 29.0,
+        "magnitude": 2.9,
+        "location": "008km N 67Â° E of Jasaan (Misamis Oriental)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          124.85,
-          8.71
+          124.83,
+          8.68
         ]
       }
     },
@@ -1468,17 +1728,17 @@
         "date": "31 December 2026",
         "time": "09:00 PM",
         "time_24": "21:00",
-        "latitude": 11.1,
-        "longitude": 126.6,
-        "depth_km": 22.0,
+        "latitude": 11.18,
+        "longitude": 126.4,
+        "depth_km": 16.0,
         "magnitude": 3.5,
-        "location": "096km N 86Â° E of Guiuan (Eastern Samar)"
+        "location": "075km N 78Â° E of Guiuan (Eastern Samar)"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          126.6,
-          11.1
+          126.4,
+          11.18
         ]
       }
     },
